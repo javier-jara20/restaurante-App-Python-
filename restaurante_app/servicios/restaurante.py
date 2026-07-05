@@ -1,0 +1,16 @@
+# Clase que administra los productos
+
+class Restaurante:
+
+    def __init__(self):
+        self.productos = []
+
+    def agregar_producto(self, producto):
+        self.productos.append(producto)
+
+    def mostrar_productos(self):
+        print("PRODUCTOS DEL RESTAURANTE\n")
+
+        for producto in self.productos:
+            producto.mostrar_informacion()
+            print()
